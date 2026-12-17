@@ -1,6 +1,6 @@
 ## Melih Gürlek
 
-AI engineer. Istanbul. RAG agents on Azure at **Ensight Data & AI**.
+AI engineer. Istanbul. I built RAG agents on Azure at **Ensight Data & AI**; now looking for what's next.
 
 I build LLM systems that aren't allowed to lie, and I read other people's code for the bugs they didn't see. The second one is faster.
 

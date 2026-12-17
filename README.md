@@ -7,12 +7,16 @@ I build LLM systems that aren't allowed to lie, and I read other people's code f
 #### In other people's code
 
 - containerd sits under Docker and most of Kubernetes. One malformed digest crashes it. **[CVE-2026-95839](https://github.com/containerd/containerd/security/advisories/GHSA-vwhp-8p66-mq4f)**, credited.
-- The NSA has a bug report from me in **Ghidra**. They accepted it. Details when they publish.
+- Feed the NSA's **Ghidra** one crafted Android app and it eats all the memory it can find. [GHSA-gh9w-rvr5-4gmp](https://github.com/NationalSecurityAgency/ghidra/security/advisories/GHSA-gh9w-rvr5-4gmp), published.
 - [perses/shared#255](https://github.com/perses/shared/pull/255): their panel links menu didn't open inside the overflow menu. Now it does. Merged.
 
 #### Things I've built
 
 - **AlignCV**: tailors a resume to any job posting and cannot invent a single line. It also reads the job boards every morning so I don't have to. *Private. Ask.*
+- **[hum](https://github.com/melihgurlek/hum)**: YouTube Music without the ads, the account or the weight. Linux, Windows and Android, in Tauri and Rust. It talks to YouTube through **[ytmusic-rs](https://github.com/melihgurlek/ytmusic-rs)**, which I also wrote.
+- **[Kigae](https://github.com/melihgurlek/Kigae)**: hold Meta+Shift+T, pick a rice, and the whole KDE desktop changes. No logging out.
+- **[pafta](https://github.com/melihgurlek/pafta)**: a KDE rice where the wallpaper is a survey map of real terrain, reprinted every 10 minutes under the real sun.
+- **[rklight](https://github.com/melihgurlek/rklight)**: my RK65 keyboard's lights, without the vendor app. One 6 MB Rust binary, CLI and a window.
 - **[lexiconweaver-core](https://github.com/melihgurlek/lexiconweaver-core)**: machine translators rename the same character three times in ten chapters. This one doesn't.
 - **[InsiderProject](https://github.com/melihgurlek/InsiderProject)**: a Go transaction engine from my Insider internship. Concurrent task queue on PostgreSQL, Redis in front, and a p95 latency dashboard, because I wanted the number.
 - **[GoodreadsScore](https://github.com/melihgurlek/GoodreadsScore)**: Goodreads ratings on Amazon and Kitapyurdu. I shouldn't need a second tab.
@@ -34,6 +38,6 @@ I build LLM systems that aren't allowed to lie, and I read other people's code f
 
 ---
 
-Python, Go, TypeScript, C#. Whatever you're using, I'll have it by Monday.
+Python, Go, Rust, TypeScript, C#. Whatever you're using, I'll have it by Monday.
 
 If you're hiring: [LinkedIn](https://linkedin.com/in/melihgurlek). If you're a maintainer: check your security advisories.

@@ -14,7 +14,7 @@ I build LLM systems that aren't allowed to lie, and I read other people's code f
 
 - **AlignCV**: tailors a resume to any job posting and cannot invent a single line. It also reads the job boards every morning so I don't have to. *Private. Ask.*
 - **[hum](https://github.com/melihgurlek/hum)**: YouTube Music without the ads, the account or the weight. Linux, Windows and Android, in Tauri and Rust. It talks to YouTube through [ytmusic-rs](https://github.com/sonorahq/ytmusic-rs), which I didn't write but do [send fixes to](https://github.com/sonorahq/ytmusic-rs/pulls/melihgurlek).
-- **[Stub](https://github.com/melihgurlek/entertainment-tracker)**: tracks movies, shows and anime on Android. Tear off the ticket stub and the episode is watched. No account, no feed, no streak to feel bad about.
+- **[Stub](https://github.com/melihgurlek/stub)**: tracks movies, shows and anime on Android. Tear off the ticket stub and the episode is watched. No account, no feed, no streak to feel bad about.
 - **[Kigae](https://github.com/melihgurlek/Kigae)**: hold Meta+Shift+T, pick a rice, and the whole KDE desktop changes. No logging out.
 - **[pafta](https://github.com/melihgurlek/pafta)**: a KDE rice that turns the desktop into a nautical chart of İstanbul, with real depths and real ferry routes. Paper by day, night chart after dark.
 - **[rklight](https://github.com/melihgurlek/rklight)**: my RK65 keyboard's lights, without the vendor app. One 6 MB Rust binary, CLI and a window.

@@ -12,7 +12,7 @@ I build LLM systems that aren't allowed to lie, and I read other people's code f
 
 #### Things I've built
 
-- **AlignCV**: tailors a resume to any job posting, and every line has to cite something I actually did. No source, no line. It also reads the job boards every morning so I don't have to. *Private. Ask.*
+- **[AlignCV](https://github.com/melihgurlek/aligncv-core)**: tailors a resume to any job posting, and every line has to cite something I actually did. No source, no line. It also reads the job boards every morning so I don't have to.
 - **[hum](https://github.com/melihgurlek/hum)**: YouTube Music without the ads, the account or the weight. Linux, Windows and Android, in Tauri and Rust.
 - **[Stub](https://github.com/melihgurlek/stub)**: tracks movies, shows and anime on Android. Tear off the ticket stub and the episode is watched. No account, no feed, no streak to feel bad about.
 - **[pafta](https://github.com/melihgurlek/pafta)**: a KDE rice that turns the desktop into a nautical chart of İstanbul, with real depths and real ferry routes. Paper by day, night chart after dark.
